@@ -1,6 +1,6 @@
 [Modrinth]: https://modrinth.com/plugin/vehicles-crafting
 [Hangar]: https://hangar.papermc.io/srnyx/VehiclesCrafting
-[Spigot]: https://spigotmc.org/resources/######
+[Spigot]: https://spigotmc.org/resources/117788
 [Bukkit]: https://dev.bukkit.org/projects/vehicles-crafting
 [GitHub]: https://github.com/srnyx/vehicles-crafting/releases
 
