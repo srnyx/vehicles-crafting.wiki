@@ -13,7 +13,7 @@
 [starsImg]: https://img.shields.io/github/stars/srnyx/vehicles-crafting?style=flat&color=ffff00&label=Stars&logo=github&logoColor=ffff00
 [stars]: https://github.com/srnyx/vehicles-crafting/stargazers
 
-> © 2023 **[srnyx](https://srnyx.com)**  
+> © 2024 **[srnyx](https://srnyx.com)**  
 > Thank you for using my plugin
 >
 > **[Modrinth]** | **[Hangar]** | **[Spigot]** | **[Bukkit]** | **[GitHub]**
