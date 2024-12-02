@@ -1,4 +1,4 @@
-Each type of vehicle has its own recipe file in the `plugins/VehiclesCrafting/recipes` file
+Each type of vehicle has its own recipe file in the `plugins/VehiclesCrafting/recipes` folder
 
 In each of these files, the vehicle names are listed with their recipes below each of them.
 
